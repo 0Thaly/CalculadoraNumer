@@ -1,0 +1,11 @@
+WebServices para o Ceará (CE):
+- O Ceará utiliza a SVAN (Sefaz Virtual do Ambiente Nacional) para a maioria dos serviços.
+- Para o serviço NFeDistribuicaoDFe (Download de XML), o endereço é o do Ambiente Nacional (AN).
+
+Endereços Ambiente Nacional (AN):
+Produção: https://www1.nfe.fazenda.gov.br/NFeDistribuicaoDFe/NFeDistribuicaoDFe.asmx
+Homologação: https://hom1.nfe.fazenda.gov.br/NFeDistribuicaoDFe/NFeDistribuicaoDFe.asmx
+
+A biblioteca PyNFe já deve lidar com a seleção automática baseada na UF, mas é importante garantir que o mapeamento para 'CE' esteja correto.
+A SVAN é utilizada pelo Ceará para: NfeAutorizacao, NfeRetAutorizacao, NfeInutilizacao, NfeConsultaProtocolo, NfeStatusServico, RecepcaoEvento.
+A distribuição de DF-e é centralizada no Ambiente Nacional (AN) para todos os estados.

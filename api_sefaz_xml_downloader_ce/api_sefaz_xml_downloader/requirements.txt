@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pynfe
+lxml
+pydantic
+python-multipart
